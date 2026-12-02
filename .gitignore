@@ -1,0 +1,6 @@
+video.webm
+video_40min.webm
+yolo11n.pt
+yolo11n.onnx
+images/
+*.cache

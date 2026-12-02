@@ -1,0 +1,9 @@
+path: /workspaces/CS407/project/dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: human
+  1: bus
+  2: semi
